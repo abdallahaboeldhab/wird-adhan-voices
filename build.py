@@ -9,9 +9,6 @@ V=[
  dict(id='aishatu',src='aishatu.ogg',name='مؤذّن — تسجيل Aishatu98',place='تسجيل أذان قصير (٤٢ ثانية)',author='Aishatu98 (Wikimedia Commons)',source='https://commons.wikimedia.org/wiki/File:Adhan.ogg'),
  dict(id='jerkysynth',src='fs_470778.mp3',name='أذان — تسجيل جيركي سينث',place='تسجيل ميداني من الشارع',author='jerkysynth (Freesound)',source='https://freesound.org/people/jerkysynth/sounds/470778/'),
  dict(id='oman',src='fs_682084.mp3',name='أذان — جبل شمس، عُمان',place='تسجيل ميداني في الجبل',author='denkmal (Freesound)',source='https://freesound.org/people/denkmal/sounds/682084/'),
- dict(id='jerusalem',src='fs_239921.mp3',name='أذان — القدس الشرقية',place='تسجيل ميداني، عدة مساجد',author='nikitralala (Freesound)',source='https://freesound.org/people/nikitralala/sounds/239921/'),
- dict(id='abudhabi',src='fs_331518.mp3',name='أذان — أبوظبي',place='تسجيل ميداني مع صدى',author='nikitralala (Freesound)',source='https://freesound.org/people/nikitralala/sounds/331518/'),
- dict(id='cairo_park',src='fs_683120.mp3',name='أذان — حديقة الأزهر، القاهرة',place='تسجيل ميداني مع صوت مية',author='AhmadAiuby (Freesound)',source='https://freesound.org/people/AhmadAiuby/sounds/683120/'),
 ]
 def ff(*a):subprocess.run(['ffmpeg','-loglevel','error','-y',*a],check=True)
 def sha(p):return hashlib.sha256(open(p,'rb').read()).hexdigest()

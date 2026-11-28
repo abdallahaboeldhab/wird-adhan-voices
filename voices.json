@@ -60,66 +60,6 @@
    "preview": "files/oman-preview.mp3",
    "sha256_ios": "3da3b7b5a1a397ee25f3f7bd4b1a61ab35ed5ed4dd46a20a19a586891a5c7cf4",
    "sha256_android": "d7554f3de2a370d51aaa3662dc74e732bc133b075eaf99e503cee52e11229a62"
-  },
-  {
-   "id": "jerusalem",
-   "name": "أذان — القدس الشرقية",
-   "place": "تسجيل ميداني، عدة مساجد",
-   "license": "CC0 1.0 (ملك عام)",
-   "author": "nikitralala (Freesound)",
-   "source": "https://freesound.org/people/nikitralala/sounds/239921/",
-   "bytes": 1278978,
-   "ios": {
-    "url": "files/jerusalem-ios.wav"
-   },
-   "android": {
-    "url": "files/jerusalem-android.mp3",
-    "mime": "audio/mpeg",
-    "ext": "mp3"
-   },
-   "preview": "files/jerusalem-preview.mp3",
-   "sha256_ios": "25536863944807e2762f5d2990ea797920b5413db49e8c8e369901122087b7f3",
-   "sha256_android": "35018a4b07003525cad48d202b0c1461cf1c9f5ad818e5ac7416457c715c1fec"
-  },
-  {
-   "id": "abudhabi",
-   "name": "أذان — أبوظبي",
-   "place": "تسجيل ميداني مع صدى",
-   "license": "CC0 1.0 (ملك عام)",
-   "author": "nikitralala (Freesound)",
-   "source": "https://freesound.org/people/nikitralala/sounds/331518/",
-   "bytes": 1278978,
-   "ios": {
-    "url": "files/abudhabi-ios.wav"
-   },
-   "android": {
-    "url": "files/abudhabi-android.mp3",
-    "mime": "audio/mpeg",
-    "ext": "mp3"
-   },
-   "preview": "files/abudhabi-preview.mp3",
-   "sha256_ios": "a9695148141b378d67c9b10909c5518a81109920e1c4f39cc4b2906d4ed14e9e",
-   "sha256_android": "1413a495fb7bc664fa930a833245e8f5a8daedbd5c76acf14cf460b645db9a59"
-  },
-  {
-   "id": "cairo_park",
-   "name": "أذان — حديقة الأزهر، القاهرة",
-   "place": "تسجيل ميداني مع صوت مية",
-   "license": "CC0 1.0 (ملك عام)",
-   "author": "AhmadAiuby (Freesound)",
-   "source": "https://freesound.org/people/AhmadAiuby/sounds/683120/",
-   "bytes": 1278978,
-   "ios": {
-    "url": "files/cairo_park-ios.wav"
-   },
-   "android": {
-    "url": "files/cairo_park-android.mp3",
-    "mime": "audio/mpeg",
-    "ext": "mp3"
-   },
-   "preview": "files/cairo_park-preview.mp3",
-   "sha256_ios": "5cda05810c78e719dada44a71178d086ec46405473406ec4461b22062bcc7fe0",
-   "sha256_android": "61e8fee1f0ae1caa6c74052266a63b9287869d600a8353177d9175576e392282"
   }
  ]
 }
